@@ -16,5 +16,5 @@
 
 
 **Solución de problemas**
-- [No se encuentra la ruta de compilación durante la instalación del paquete](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/solucion_problemas/Error_instalacion_no_encuentra_ruta_compilacion)
-- [Aparecen rutas eliminadas en las variables de entorno de ROS2](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/solucion_problemas/Error_compilacion_no_encuentra_ruta_variable_entorno)
+- [No se encuentra la ruta de compilación durante la instalación del paquete](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Error_compilacion_no_encuentra_ruta_variable_entorno)
+- [Aparecen rutas eliminadas en las variables de entorno de ROS2](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Error_compilacion_no_encuentra_ruta_variable_entorno)
