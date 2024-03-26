@@ -1,11 +1,20 @@
-# Presentación del proyecto
+# Contenido
 
+**Presentación del proyecto**
+- [Descripción del proyecto](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Descripcion_poyecto)
+- [Requisitos previos](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Requisitos_previos)
 - [Instrucciones de instalación](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Instalacion_repo)
-- **[Composición del repositorio](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Composicion_repo)**
-    - **Paquetes de ROS2**
-        - [Universal_Robots_ROS2_Driver](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Universal_Robots_ROS2_Driver)
-        - [Universal_Robots_ROS2_Description](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Universal_Robots_ROS2_Description)
-        - [data_logger](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/data_logger)
-        - [trayectories](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/trayectories)
-- Unidades funcionales
-- Equipos y materiales
+- [Composición del repositorio](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Composicion_repo)
+
+ **Paquetes de ROS2**
+- [Universal_Robots_ROS2_Driver](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Universal_Robots_ROS2_Driver)
+- [Universal_Robots_ROS2_Description](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Universal_Robots_ROS2_Description)
+- [data_logger](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/data_logger)
+- [trayectories](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/trayectories)
+
+**Control de temperatura**
+
+
+**Solución de problemas**
+- [No se encuentra la ruta de compilación durante la instalación del paquete](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/solucion_problemas/Error_instalacion_no_encuentra_ruta_compilacion)
+- [Aparecen rutas eliminadas en las variables de entorno de ROS2](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/solucion_problemas/Error_compilacion_no_encuentra_ruta_variable_entorno)
