@@ -13,3 +13,4 @@ Puede ver el contenido de la variable de entorno haciendo `echo $NOMBRE_VARIABLE
 Para eliminar las rutas sobrantes y dejar las necesarias ya existentes, se recomienda ejecutar desde la terminal el siguiente comando poniendo como argumento ÚNICAMENTE las rutas que le interesen.
 
 ![Corregir el contenido de la variable de entorno](./images/ejemplo_COLCONPREFIXPATH_3.png)
+
