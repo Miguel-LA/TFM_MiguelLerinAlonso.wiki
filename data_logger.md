@@ -1,4 +1,4 @@
-# data_logger
+# Paquete data_logger
 
 Este paquete de ROS 2 permite correr un proceso en segundo plano que toma datos directos del UR de forma constante. Los nodos definidos en este paquete se encuentran en la ruta `/workspace/ros_ur_driver/src/data_logger/data_logger/`. A continuación se definen los nodos que componen dicho paquete.
 

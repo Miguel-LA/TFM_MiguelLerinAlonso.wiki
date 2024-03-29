@@ -1,4 +1,4 @@
-# rutine_launcher
+# Paquete rutine_launcher
 
 Este paquete aporta una serie de rutinas predefinidas en forma de nodos independientes con capacidad para invocar a otros nodos de paquetes más especializados. La finalidad de este paquete es ofrecer una interfaz sencilla para poder correr varias líneas de comandos sencillas en procesos estandarizados dentro del propio flujo de trabajo que se desee implentar al robot.
 

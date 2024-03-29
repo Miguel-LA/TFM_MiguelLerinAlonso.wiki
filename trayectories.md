@@ -1,4 +1,4 @@
-# trayectories
+# Paquete trayectories
 
 Este paquete permite trazar trayectorias definidas por un conjunto de puntos guardados en un fichero CSV. Las trayectorias se encuentran guardadas dentro del directorio `workspace/ros_ur_driver/src/trayectories/data/`. Los nodos que componen este paquete se encuentran dentro del directorio `workspace/ros_ur_driver/src/trayectories/trayectories/`. 
 
