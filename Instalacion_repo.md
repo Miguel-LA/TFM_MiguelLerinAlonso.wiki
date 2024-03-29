@@ -47,7 +47,7 @@ cd ./TFM_MiguelLerinAlonso/workspace/ros_ur_driver/
 
 En este fragmento de código se descarga una copia de la rama `main` con las instrucciones `-b main`. Si desea descargar otra rama recuerde cambiar las instrucciones por la forma `-b <nombre_rama>`
 
-> [!NOTE] NOTA
+> [!NOTE]
 >
 > En el ejemplo se está optando por la opción de clonación mediante protocolo HTPPS. Si lo desea también puede utilizar Github para emplear otros protocolos como:
 > A. SSH:
