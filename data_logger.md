@@ -4,6 +4,10 @@ Este paquete de ROS 2 permite correr un proceso en segundo plano que toma datos 
 
 Este paquete depende de la conexión del robot al computador mediante movit2 y rviz, ya que se sirve de muchos de los tipos de mensajes y servicios proporcionados.
 
+> **IMPORTANTE**
+>
+> Todos los nodos de este paquete guardan una copia del CSV resultado de su operación en la ruta dada por el argumento `ruta_guardado` y TAMBIÉN en la ruta `/workspace/ros_ur_driver/src/data_logger/results/`. Los archivos de esta ruta siguen una nomenclatura de la forma `YYYYMMdd__HHmm_datos_<nombre del nodo empleado>.csv`.
+
 ## joint_reader
 Este nodo es un suscriptor que cuando se arranca puede tomar un número concreto de muestras y guardarlas en un fichero CSV. Este nodo está especializado para tomar datos de las articulaciones del robot en COORDENADAS ARTICULARES (posición, velocidad y par). Los parámetros principales que usa son:
 
