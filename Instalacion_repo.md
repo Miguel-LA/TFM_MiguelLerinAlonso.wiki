@@ -50,6 +50,7 @@ En este fragmento de código se descarga una copia de la rama `main` con las ins
 > [!NOTE]
 >
 > En el ejemplo se está optando por la opción de clonación mediante protocolo HTPPS. Si lo desea también puede utilizar Github para emplear otros protocolos como:
+>
 > A. SSH:
 > ```bash
 > git clone git@github.com:Miguel-LA/TFM_MiguelLerinAlonso.git
