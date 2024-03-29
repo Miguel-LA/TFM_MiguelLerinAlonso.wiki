@@ -3,7 +3,7 @@
 **[BIENVENIDA A LA WIKI](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki)**
 
 **Presentación del proyecto**
-- [Descripción del proyecto](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Descripcion_poyecto)
+- [Descripción del proyecto](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Descripcion_proyecto)
 - [Requisitos previos](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Requisitos_previos)
 - [Instrucciones de instalación](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Instalacion_repo)
 - [Composición del repositorio](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Composicion_repo)

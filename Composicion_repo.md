@@ -15,3 +15,5 @@ Son las carpetas dentro del directorio `workspace/ros_ur_driver/src`. Los paquet
 - [data_logger](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/data_logger): Este paquete sirve para tomar muestras en directo de los diferentes sensores del UR. Existen varios nodos especializados en diferentes datos del PLC del roboy, así como un nodo configurable para extraer dichos datos corriendo en segundo plano en forma de CSV.
 
 - [trayectories](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/trayectories): Este paquete establece el trazado de diversas trayectorias planteadas. Puede trabajar con varias opciones como el trazado de trayectorias con cálculo de posiciones en el espacio cartessiano o en el espacio articular.
+
+- [rutine_launcher](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/rutine_launcher): Paquete que permite ejecutar varias rutinas predefinidas en las que pueden intervenir nodos de otros paquetes en un orden concreto y/o al mismo tiempo. Este paquete sirve de interfaz y se recomienda la lectura de su propia página de la wiki.
