@@ -2,7 +2,9 @@
 
 Este paquete permite trazar trayectorias definidas por un conjunto de puntos guardados en un fichero CSV. Las trayectorias se encuentran guardadas dentro del directorio `workspace/ros_ur_driver/src/trayectories/data/`. Los nodos que componen este paquete se encuentran dentro del directorio `workspace/ros_ur_driver/src/trayectories/trayectories/`. 
 
-> **NOTA.** `trayectories` se encuentra mal escrito en inglés a causa de una broma interna del autor del repositorio. Siendo puristas, debería llamarse `trajectories`.
+> [!NOTE] NOTA DEL AUTOR
+> 
+> `trayectories` se encuentra mal escrito en inglés a causa de una broma interna del autor del repositorio. Siendo puristas, debería llamarse `trajectories`.
 
 ## move_l
 Este nodo es capaz de leer las coordenadas cartesianas de un csv almacenado en la carpeta `./data/ `y calcular los movimientos necesarios para poder efectuarla. Enesta versión, el robot se mueve calculando todas las poses en un sistema de coordanades lineales (cartesianas xyz). 
