@@ -97,7 +97,7 @@ Compruebe que puede lanzar los archivos de conexionado con el robot o el de simu
 
 En caso de continuar con problemas, se recomienda revisar su versiones de ROS2, Moveit y el controlador de UR para ROS2. A continuación, volver a intentarlo siguiendo las instrucciones del manual.
 
-### Sourceo automático del espacio de trabajo
+### Hacer source automático del espacio de trabajo
 Para evitar estar haciendo un source explícito cada vez que se inicie una instancia del espacio de trabajo, se puede almacenar su dirección en el directorio `~/.bashrc`. 
 
 Desde la carpeta del repositorio instalado (`~/TFM_MiguelLerinAlonso/workspace/ros_ur_driver/`) guarde la dirección absoluta de su ubicación en una variable de entorno.
