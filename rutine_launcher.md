@@ -1,8 +1,8 @@
 # Paquete rutine_launcher
 
-Este paquete aporta una serie de rutinas predefinidas en forma de nodos independientes con capacidad para invocar a otros nodos de paquetes más especializados. La finalidad de este paquete es ofrecer una interfaz sencilla para poder correr varias líneas de comandos sencillas en procesos estandarizados dentro del propio flujo de trabajo que se desee implentar al robot.
+Este paquete aporta una serie de rutinas predefinidas en forma de nodos independientes con capacidad para invocar a otros nodos de paquetes más especializados. La finalidad de este paquete es ofrecer una interfaz sencilla para poder correr varias líneas de comandos sencillas en procesos estandarizados dentro del propio flujo de trabajo que se desee implementar al robot.
 
-Algunos de los nodes que definen rutinas de utilidad son:
+Algunos de los nodos que definen rutinas de utilidad son:
 
 ## super_logger_launcher
 Este nodo permite define y ejecuta una rutina consistente en el cálculo de una trayectoria y la ejecución del nodo `super_logger`. Lo primero que hace este nodo es calcular la trayectoria y quedarse escuchando a la recepción de un mensaje de continuación, en ese momento manda correr el nodo del super_logger con las instrucciones deseadas.
