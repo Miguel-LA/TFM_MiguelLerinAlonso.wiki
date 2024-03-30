@@ -6,11 +6,12 @@ Para que el repositorio pueda funcionar correctamente, antes debe tener instalad
 2. Una versión de Moveit compatible con su versión de ROS2. En este proyecto se descargó la [compatible con ROS2 Humble](https://moveit.picknik.ai/humble/index.html).
 3. Una copia del [controlador de UR para ROS2](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver). Se usó la desarrollada para ROS2 Humble.
 
-En las siguientes secciones se desarrollará una breve descripción del software necesario. No obstante, se recomienda tomar siempre como referencia la documentación oficial.
+>[!NOTE]
+>En las siguientes secciones se desarrollará una breve descripción del software necesario. No obstante, se recomienda tomar siempre como referencia la documentación oficial.
 
 ## ROS 2
 ### Descripción
-ROS 2, o Robot Operating System 2, es una plataforma de software de código abierto diseñada para el desarrollo de robots y sistemas robóticos.  Se trata de una plataforma de software modular y distribuida que proporciona una infraestructura para el desarrollo de sistemas robóticos complejos. Se basa en una arquitectura orientada a mensajes que permite a los componentes del sistema (llamados nodos) comunicarse entre sí de forma asíncrona a través de canales de comunicación llamados tópicos, servicios y acciones.
+ROS 2, o _Robot Operating System 2_, es una plataforma de software de código abierto diseñada para el desarrollo de robots y sistemas robóticos.  Se trata de una plataforma de software modular y distribuida que proporciona una infraestructura para el desarrollo de sistemas robóticos complejos. Se basa en una arquitectura orientada a mensajes que permite a los componentes del sistema (llamados nodos) comunicarse entre sí de forma asíncrona a través de canales de comunicación llamados tópicos, servicios y acciones.
 
 ROS 2 se utiliza en una amplia variedad de aplicaciones robóticas como:
 
@@ -59,7 +60,7 @@ sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
 ```
 
-Actilice los paquetes de software de su sistema operativo e instale ROS 2 Humble. En este caso se toma la versión básica, que ya incluye todas las extensiones necesarias para comenzar a funcionar.
+Actualice los paquetes de software de su sistema operativo e instale ROS 2 Humble. En este caso se toma la versión básica, que ya incluye todas las extensiones necesarias para comenzar a funcionar.
 
 ```bash
 sudo apt update
@@ -92,9 +93,9 @@ source /opt/ros/humble/setup.bash
 ros2 run demo_nodes_cpp listener
 ```
 
-> **IMPORTANTE**
+> [!IMPORTANT]
 >
-> Para desintalar su versión de ROS 2 consulte la documentación oficial.
+> Para desinstalar su versión de ROS 2 consulte la [documentación oficial](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html#uninstall).
 
 
 ## Moveit2
@@ -125,14 +126,14 @@ Haga source de su instalación de ROS2. A continuación recuerde instalar el ges
 source /opt/ros/humble/setup.bash
 sudo apt install python3-rosdep
 ```
- Revise que tenga todos los paquetes de ROS 2 actulizados e instalados.
+ Revise que tenga todos los paquetes de ROS 2 actualizados e instalados.
 ```bash
 sudo rosdep init
 rosdep update
 sudo apt update
 sudo apt dist-upgrade
 ```
-Vuelva a instalar colcon en su version `--mixin` para que así sea compatible con Moveit2. Recuerde también instalar el importador de herramientas vsctools en su versión de python para los nodos que utilicen este lenguaje.
+Vuelva a instalar colcon en su versión `--mixin` para que así sea compatible con Moveit2. Recuerde también instalar el importador de herramientas vsctools en su versión de python para los nodos que utilicen este lenguaje.
 
 ```bash
 sudo apt install python3-colcon-common-extensions
@@ -180,7 +181,7 @@ Este controlador se desarrolla sobre la biblioteca [Universal_Robots_Client_Libr
 
 El controlador es compatible en toda la línea de robots UR, desde una carga útil de 3 kg hasta una carga útil de 16 kg, e incluye tanto la serie CB3 como la serie E.
 
-El controlador se encuentra [disponible en su propio repositorio de GitHub](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver) y se indica que es compatible para varias versiones de ROS2 como [Humble](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/tree/humble), Foxy, Iron y Galctic.
+El controlador se encuentra [disponible en su propio repositorio de GitHub](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver) y se indica que es compatible para varias versiones de ROS2 como [Humble](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/tree/humble), Foxy, Iron y Galactic.
 
 ### Instalación rápida
 
