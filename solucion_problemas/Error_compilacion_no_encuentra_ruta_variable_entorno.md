@@ -1,4 +1,4 @@
-# En las variables de entorno figuran rutas antiguas ya borradas
+# PROBLEMA: En las variables de entorno figuran rutas antiguas ya borradas
 
 En ocasiones es posible que al hacer colcon build con diferentes espacios de trabajos e instancias, se puedan quedar almacenadas en las variables de entorno de ROS2 rutas de archivos y carpetas que ya no existen. En ese caso proceder como se describe a continuación.
 
