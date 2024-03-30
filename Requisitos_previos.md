@@ -6,7 +6,7 @@ Para que el repositorio pueda funcionar correctamente, antes debe tener instalad
 2. Una versión de Moveit compatible con su versión de ROS2. En este proyecto se descargó la [compatible con ROS2 Humble](https://moveit.picknik.ai/humble/index.html).
 3. Una copia del [controlador de UR para ROS2](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver). Se usó la desarrollada para ROS2 Humble.
 
->[!NOTE]
+>[!IMPORTANT]
 >En las siguientes secciones se desarrollará una breve descripción del software necesario. No obstante, se recomienda tomar siempre como referencia la documentación oficial.
 
 ## ROS 2
@@ -93,7 +93,7 @@ source /opt/ros/humble/setup.bash
 ros2 run demo_nodes_cpp listener
 ```
 
-> [!IMPORTANT]
+> [!NOTE]
 >
 > Para desinstalar su versión de ROS 2 consulte la [documentación oficial](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html#uninstall).
 
