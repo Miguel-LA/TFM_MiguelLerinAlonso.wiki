@@ -39,5 +39,5 @@ Si se ha podido realizar el arranque siguiendo estos pasos y sin problemas se po
 Nótese que la instacición de Moveit y Rviz ha sido exitosa y la POSICIÓN DEL UR VIRTUALIZADO DEBE COINCIDIR CON LA DEL REAL.
 
 > [!NOTE]
-> Para resolución de problemas relacionados con la pérdida de control de la instancia de Moveit y un mal inicio se recomiendo consultar [este artículo](./solucion_problemas/Error_ejecucion_movimientos_moveit.md) de la wiki.
+> Para resolución de problemas relacionados con la pérdida de control de la instancia de Moveit y un mal inicio se recomiendo consultar [este artículo](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Error_ejecucion_movimientos_moveit) de la wiki.
 
