@@ -18,11 +18,13 @@ Para corregir estos problemas proceder según estas instrucciones:
 ![Interfaz gráfica de planificación de Moveit y Rviz](https://moveit.picknik.ai/humble/_images/rviz_plugin_collision_aware_ik_checkbox.png)
 
 ## Notas importantes
-> [!NOTE] Nota 1
+> [!NOTE]
+> **NOTA 1**
 > Se ha visto por la propia experiencia de los usuarios que en ocasiones puede salir en la tablet del UR un mensaje de error. El mensaje indica que no es posible conectar con la Ip del ordenador conectado por Ethernet. En dicho mensaje aparecerán dos opciones: (1) Continuar la ejecución y (2) Para la ejecución del script de External Control.
 > Este problema ocurre de forma común sobre todo si se arranca el script de External Control antes de arrancar la instancia del entorno virtual de Moveit  y RViz.
 >  Esto se debe a que todavía no se ha sincronizado la interfaz de la tabler del UR con la aportada por ROS. Se recomienda dar a la opción de parar la ejecución del External Control y una vez que se haya abierto RViz volver a darle al play.
 > ![](https://global.discourse-cdn.com/business7/uploads/universal_robots/original/2X/f/f21f201022fef3ea443bb1824ba7d68c6c00f79b.jpeg)
 
-> [!NOTE] Nota 2
+> [!NOTE] 
+> **NOTA 2**
 > Es posible que en las primeras ejecuciones (nada más arrncar la instancia de RViz con Moveit) no se pueda ejecutar el movimiento planificado desde el ordenador pulsando primero *Planning* y posteriormente *Execute*, o que directamente no se pueda terminar de calcular la trayectoria por parte de Moveit. Se recomienda que en dicho caso se pulse el botón de *Plan & Execute*.
