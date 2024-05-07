@@ -30,4 +30,4 @@ Para corregir estos problemas proceder según estas instrucciones:
 
 > [!NOTE] 
 > **NOTA 2**
-> Es posible que en las primeras ejecuciones (nada más arrncar la instancia de RViz con Moveit) no se pueda ejecutar el movimiento planificado desde el ordenador pulsando primero *Planning* y posteriormente *Execute*, o que directamente no se pueda terminar de calcular la trayectoria por parte de Moveit. Se recomienda que en dicho caso se pulse el botón de *Plan & Execute*.
+> Es posible que en las primeras ejecuciones (nada más arrncar la instancia de RViz con Moveit) no se pueda ejecutar el movimiento planificado desde el ordenador pulsando primero *Planning* y posteriormente *Execute*, o que directamente no se pueda terminar de calcular la trayectoria por parte de Moveit. Se recomienda que en dicho caso se pulse el botón de *Plan & Execute*
