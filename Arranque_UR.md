@@ -16,7 +16,11 @@ Lo primero de todo es encender el robot UR desde la tablet que se encuentra cone
 
 Para poder configurar un script de external control se debe hacer en la pestaña de comandos una instrucción de nombre *External Control*. Similar a una instrucción move_j o move_l, esta instrucción habilitará el control externo cuando se pulse el botón de play.
 
+![](./images/tablet_External_control_programa.jpg)
+
 A continuación se debe configurar el ordenador de conexión. En el caso del UR10 empleado, el usuario debe desplazarse a la pestaña de configuración y buscar el apartado de *External Control*. Una vez dentro, introducir la IP de su equipo y  el nombre de la máquina Linux que hará de host. El puerto se puede dejar configurado a selección del usuario.
+
+![](./images/tablet_External_control_configuracion.jpg)
 
 Con esta configuración establecida, se debe conectar el Ur al ordenador mediante cable Ethernet.
 
@@ -34,10 +38,10 @@ Mientras se carga la instancia del fichero ``launch``, rápidamente se debe ejec
 ### Resultados esperados
 Si se ha podido realizar el arranque siguiendo estos pasos y sin problemas se podrá visualizar una interfaz como la de la siguiente imagen. Con esta interfaz debe ser posible manejar en vivo el robot siguiendo las instrucciones aportadas por la propia [Guía de Moveit](https://moveit.picknik.ai/humble/doc/tutorials/quickstart_in_rviz/quickstart_in_rviz_tutorial.html).
 
-![](./images/arranque_ur_bien_ejemplo.jpeg)
+![](./images/arranque_ur_coincide_todo_bien.jpg)
 
-Nótese que la instacición de Moveit y Rviz ha sido exitosa y la POSICIÓN DEL UR VIRTUALIZADO DEBE COINCIDIR CON LA DEL REAL.
+Nótese que si la instalación de Moveit y Rviz ha sido exitosa y la POSICIÓN DEL UR VIRTUALIZADO DEBE COINCIDIR CON LA DEL REAL.
 
 > [!NOTE]
-> Para resolución de problemas relacionados con la pérdida de control de la instancia de Moveit y un mal inicio se recomiendo consultar [este artículo](./solucion_problemas/Error_ejecucion_movimientos_moveit.md) de la wiki.
+> Para resolución de problemas relacionados con la pérdida de control de la instancia de Moveit y un mal inicio se recomiendo consultar [este artículo](https://github.com/Miguel-LA/TFM_MiguelLerinAlonso/wiki/Error_ejecucion_movimientos_moveit) de la wiki.
 
