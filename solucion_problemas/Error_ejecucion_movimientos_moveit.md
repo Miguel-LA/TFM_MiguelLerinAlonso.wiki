@@ -13,7 +13,7 @@ Para corregir estos problemas proceder según estas instrucciones:
    ![](/images/arranque_ur_coincide_todo_bien.jpg)
 6. Comprobar que se puede mover la pose objetivo (marcada en color naranja) dentro del entorno virtual y que no se aprecian cambios en el robot real (ni en su virtualización).
    ![](/images/ur_mover_pose_objetivo.jpg)
-7. Comprobar que el entorno virtual responde a modificaciones en la pose del robot real. Este paso se puede hacer mediante dos alternativas. En ambas será necesario volver a darle al *play* del script de External Control.
+7. Comprobar que el entorno virtual responde a modificaciones en la pose del robot real. Este paso se puede hacer mediante dos alternativas. En ambas será necesario volver a darle al botón de *play* del script de External Control.
    1. Mover el robot manualmente con la tablet y pulsando el botón negro de su parte trasera.
    2. Mover el robot desde la tablet utilizando la pestaña de movimientos articulares.
 8. Para mover el robot clicar en el botón de *Planning* y posteriormente en *Execute* (Consultar nota 2)
