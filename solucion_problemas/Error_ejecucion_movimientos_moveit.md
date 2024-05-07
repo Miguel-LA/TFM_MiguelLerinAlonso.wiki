@@ -7,12 +7,12 @@ Para corregir estos problemas proceder según estas instrucciones:
 1. Cerrar la terminal entera con todas las instancias (pestañas y/o pantallas secundarias) que se estén ejecutando en ella. Independientemente de que sea RViz o un nodo de ROS2 corriéndose en segundo plano.
 2. En la tablet del UR, poner en pausa el script de *External Control* y comprobar que se tiene bien configurado el nombre del computador y su IP.
 3. Con el nombre y la IP comprobadas,  volver a abrir una nueva terminal. En la nueva terminal desplazarse al directorio de trabajo e invocar al  archivo launch.
-   ![](/images/invocar_archivo_launch.jpg)
+![](./images/invocar_archivo_launch.jpg)
 4. Mientras se carga el  visualizador RViz, rápidamente darle al *play* en la tablet y activar el external control. (Consultar nota 1)
 5. Cuando se ha cargado la instancia de RViz con Moveit, debe aparecer el robot virtualizado en la misma posición que en la realidad. En caso contrario se debe cerrar RViz y proceder de nuevo como en el paso 4.
-   ![](/images/arranque_ur_coincide_todo_bien.jpg)
+![](./images/arranque_ur_coincide_todo_bien.jpg)
 6. Comprobar que se puede mover la pose objetivo (marcada en color naranja) dentro del entorno virtual y que no se aprecian cambios en el robot real (ni en su virtualización).
-   ![](/images/ur_mover_pose_objetivo.jpg)
+![](./images/ur_mover_pose_objetivo.jpg)
 7. Comprobar que el entorno virtual responde a modificaciones en la pose del robot real. Este paso se puede hacer mediante dos alternativas. En ambas será necesario volver a darle al botón de *play* del script de External Control.
    1. Mover el robot manualmente con la tablet y pulsando el botón negro de su parte trasera.
    2. Mover el robot desde la tablet utilizando la pestaña de movimientos articulares.
